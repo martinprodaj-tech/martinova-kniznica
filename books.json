@@ -1191,5 +1191,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-11-26T11:34:04.821Z"
+  },
+  {
+    "id": "intake-132",
+    "title": "Línia: Triler z prostredia Saudskej Arábie",
+    "author": "Miroslav Tomondy",
+    "description": "Nový prírastok; popis na overenie.",
+    "cover": "/covers/intake-20261213-204739.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-13T19:47:37.108Z"
   }
 ]
