@@ -1224,5 +1224,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-16T15:51:35.793Z"
+  },
+  {
+    "id": "intake-135",
+    "title": "Mysli jasně! Jak získat klid, nadhled a kontrolu nad svými myšlenkami",
+    "author": "Darius Foroux",
+    "description": "Kniha radí, ako získať pokoj, nadhľad a kontrolu nad svojimi myšlienkami.",
+    "cover": "/covers/intake-20261216-201747.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-16T19:17:44.526Z"
   }
 ]
