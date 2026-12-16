@@ -1202,5 +1202,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-13T19:47:37.108Z"
+  },
+  {
+    "id": "intake-133",
+    "title": "Spravedlivý růst: O stagnujícím Česku a prosperitě pro všechny",
+    "author": "Daniel Prokop",
+    "description": "Kniha analyzuje príčiny stagnácie Česka a možnosti dosiahnutia prosperity pre všetkých.",
+    "cover": "/covers/intake-20261216-164623.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-16T15:46:21.703Z"
   }
 ]
