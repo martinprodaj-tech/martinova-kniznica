@@ -1235,5 +1235,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-16T19:17:44.526Z"
+  },
+  {
+    "id": "intake-136",
+    "title": "Vrahom nie je Alice",
+    "author": "Iris Starling",
+    "description": "Kniha ponúka vražedné hlavolamy, v ktorých čitateľ pátra po vrahovi medzi tisíckami podozrivých.",
+    "cover": "/covers/intake-20261220-110730.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-20T10:07:29.368Z"
   }
 ]
