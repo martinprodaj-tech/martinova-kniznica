@@ -1246,5 +1246,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-20T10:07:29.368Z"
+  },
+  {
+    "id": "intake-137",
+    "title": "Ako byť bohatší (a neskončiť ako gadžo): príručka rodinných financií",
+    "author": "Martin Lindák",
+    "description": "Príručka o spravovaní rodinných financií.",
+    "cover": "/covers/intake-20261226-145508.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-26T13:55:08.043Z"
   }
 ]
