@@ -1257,5 +1257,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-26T13:55:08.043Z"
+  },
+  {
+    "id": "intake-138",
+    "title": "99 mindhacků: Malé psychologické triky s velkým účinkem",
+    "author": "Timon Krause",
+    "description": "Kniha predstavuje psychologické triky a ich využitie v každodennom živote.",
+    "cover": "/covers/intake-20261228-080230.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-28T07:02:30.084Z"
   }
 ]
