@@ -1268,5 +1268,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-28T07:02:30.084Z"
+  },
+  {
+    "id": "intake-139",
+    "title": "Pohár skazy",
+    "author": "Robert Jackson Bennett",
+    "description": "Vyšetrovateľka a jej asistent pátrajú po vrahovi v ríši ohrozovanej leviatanmi.",
+    "cover": "/covers/intake-20261228-114855.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-28T10:48:55.488Z"
   }
 ]
