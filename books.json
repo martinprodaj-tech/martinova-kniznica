@@ -1279,5 +1279,16 @@
     "rating": null,
     "verificationStatus": "na overenie",
     "receivedAt": "2026-12-28T10:48:55.488Z"
+  },
+  {
+    "id": "intake-140",
+    "title": "Algebra bohatstva: Jednoduchý vzorec na bohatý život",
+    "author": "Scott Galloway",
+    "description": "Kniha ponúka rady, ako budovať finančnú istotu a bohatstvo.",
+    "cover": "/covers/intake-20261229-075949.jpg",
+    "martinusUrl": "",
+    "rating": null,
+    "verificationStatus": "na overenie",
+    "receivedAt": "2026-12-29T06:59:50.409Z"
   }
 ]
